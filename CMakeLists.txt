@@ -28,4 +28,6 @@ target_sources(${PROJECT_NAME}
 	src/main.cpp
 )
 
-target_link_libraries(${PROJECT_NAME} raylib)
+
+find_package(PNG)
+target_link_libraries(${PROJECT_NAME} PRIVATE raylib PNG::PNG)

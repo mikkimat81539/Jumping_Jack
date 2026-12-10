@@ -96,6 +96,8 @@ JumpingJack_EXTERNAL_OBJECTS =
 JumpingJack: CMakeFiles/JumpingJack.dir/src/main.cpp.o
 JumpingJack: CMakeFiles/JumpingJack.dir/build.make
 JumpingJack: /opt/homebrew/lib/libraylib.6.0.0.dylib
+JumpingJack: /opt/homebrew/lib/libpng.dylib
+JumpingJack: /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/lib/libz.tbd
 JumpingJack: CMakeFiles/JumpingJack.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/mikaelamatthews/Programming/jumping_jack/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX executable JumpingJack"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/JumpingJack.dir/link.txt --verbose=$(VERBOSE)
