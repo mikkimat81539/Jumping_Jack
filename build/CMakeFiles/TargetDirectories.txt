@@ -1,0 +1,3 @@
+/Users/mikaelamatthews/Programming/jumping_jack/build/CMakeFiles/JumpingJack.dir
+/Users/mikaelamatthews/Programming/jumping_jack/build/CMakeFiles/edit_cache.dir
+/Users/mikaelamatthews/Programming/jumping_jack/build/CMakeFiles/rebuild_cache.dir
